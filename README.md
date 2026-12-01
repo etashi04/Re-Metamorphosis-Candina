@@ -1,49 +1,72 @@
 # Re:메타모르포제 캔디나 한국어 패치
 
-[Re:メタモルフォーゼ・キャンディーナ](https://store.steampowered.com/app/4804430/)의 비공식 한국어 팬 패치입니다.
+Steam판 **Re:メタモルフォーゼ・キャンディーナ** 비공식 한국어 패치 저장소입니다.
 
-현재 버전: **v1.0.0 배포 후보** / 지원: Windows Steam판 빌드 **24063015**, AppID 4804430.
+현재 배포 후보 버전은 `v1.0.0`이며 Steam 앱 ID `4804430`, 게임 빌드 `24063015`, Windows x64 환경을 대상으로 준비했습니다.
+
+[Steam 공식 상점](https://store.steampowered.com/app/4804430/)
+
+<img width="850" height="567" alt="타이틀 화면" src="assets/screenshots/01-title-ko.jpg" />
+<img width="850" height="567" alt="한국어 선택지 화면" src="assets/screenshots/02-choice-ko.jpg" />
+<img width="850" height="567" alt="한국어 대화 화면" src="assets/screenshots/03-dialogue-ko.jpg" />
 
 ## 배포본
 
-v1.0.0은 공개 전 배포 후보입니다. 배포 파일은 [Releases](https://github.com/etashi04/Re-Metamorphosis-Candina/releases)에서 제공할 예정이며, 자동판과 수동판은 같은 번역을 포함합니다.
+현재 릴리스는 공개 전 초안입니다. 공개 후 [릴리스 페이지](https://github.com/etashi04/Re-Metamorphosis-Candina/releases)에서 다운로드할 수 있습니다.
+
+- `ReMetamorphosisCandina_Korean_Patch_v1.0.0.zip`: GUI 설치기를 통한 자동 설치·원본 복구
+- `ReMetamorphosisCandina_Korean_Patch_Manual_v1.0.0.zip`: 게임 실행 파일이 있는 폴더에 직접 복사
+- `SHA256SUMS.txt`: 배포 ZIP 무결성 확인용 체크섬
+
+게임을 종료한 상태에서 둘 중 하나만 설치하세요. 자동판에는 설치 EXE와 설치 안내문, 수동판에는 패치파일 폴더와 수동 전용 안내문이 포함되며, 두 배포본 모두 제3자 고지를 제공합니다.
 
 ## 자동 설치
 
-0. 게임을 종료하고 필요한 세이브를 백업합니다. 수동판이나 이전 시험본이 적용되어 있다면 먼저 원본을 복원합니다.
+0. 게임을 종료하고 게임 폴더와 세이브를 백업합니다. 수동판이나 이전 시험본이 적용되어 있다면 먼저 원본을 복원합니다.
 1. 자동 설치 ZIP을 게임 폴더 밖에 모두 압축 해제합니다.
-2. 'Re메타모르포제 캔디나 한국어 패치 v1.0.0.exe'를 실행합니다.
-3. ReMetacan_02.exe가 있는 게임 폴더를 선택하고 검사 → 한국어 패치 설치를 누릅니다.
-4. Steam에서 게임을 실행하고 언어 선택에서 한국어를 선택합니다.
+2. `Re메타모르포제 캔디나 한국어 패치 v1.0.0.exe`를 실행합니다.
+3. `ReMetacan_02.exe`가 있는 게임 폴더를 선택하고 **검사 → 한국어 패치 설치**를 누릅니다.
+4. 완료 후 Steam에서 게임을 실행하고 언어 선택에서 **한국어**를 선택합니다.
 
 ## 수동 설치
 
-0. 게임을 종료합니다. 이전 패치가 있으면 해당 패치의 방법으로 원본을 먼저 복원합니다.
-1. 수동 설치 ZIP을 모두 압축 해제합니다.
-2. 게임 폴더 밖에 ReMetacan_02_Data의 level0, sharedassets0.assets, resources.assets 원본 3개와 필요한 세이브를 백업합니다.
-3. '패치파일' 폴더 안의 모든 파일·폴더를 ReMetacan_02.exe가 있는 게임 폴더에 붙여넣고 덮어씁니다. '패치파일' 폴더 자체를 넣지 않습니다.
-4. Steam에서 게임을 실행하고 언어 선택에서 한국어를 선택합니다.
+0. 게임을 종료하고, 기존 패치가 있다면 해당 패치의 방법으로 원본을 먼저 복구합니다.
+1. 수동 설치 ZIP을 모두 압축 해제하고 `패치파일` 폴더를 엽니다.
+2. `ReMetacan_02.exe`가 있는 폴더의 원본 `ReMetacan_02_Data/level0`, `ReMetacan_02_Data/sharedassets0.assets`, `ReMetacan_02_Data/resources.assets`와 세이브를 게임 폴더 밖에 백업합니다.
+3. 안의 모든 파일과 폴더를 `ReMetacan_02.exe`가 있는 경로에 복사하여 병합·덮어씁니다. `패치파일` 폴더 자체를 넣지 않습니다.
+4. Steam에서 게임을 실행하고 언어 선택에서 **한국어**를 선택합니다.
 
 ## 복구
 
-- 자동판: 게임을 종료한 뒤 같은 설치기에서 게임 폴더를 검사하고 ‘원본으로 돌아가기’를 누릅니다. 게임 폴더의 _ReMetacan_KR_Backup_v1.0.0은 복구에 필요하므로 삭제·수정하지 마세요. 파일이나 백업이 변경되면 복구를 중단합니다. 원본 백업이 손상되었을 때는 Steam 파일 무결성 검사로 원본을 복원하고 ReMetacan_KoreanPatch_Licenses 폴더를 제거합니다. 세이브는 삭제하지 않습니다.
-- 수동판: 게임을 종료하고 따로 백업한 level0, sharedassets0.assets, resources.assets를 ReMetacan_02_Data에 되돌린 뒤 ReMetacan_KoreanPatch_Licenses 폴더를 삭제합니다. 원본 백업이 없으면 Steam 파일 무결성 검사로 원본을 복원하고 같은 라이선스 폴더를 제거합니다. 세이브는 삭제하지 않습니다. 수동판은 자동 설치기의 복구 기록을 만들지 않으므로 자동판의 복구 버튼으로 복원할 수 없습니다.
+- 자동판: 게임 종료 후 같은 설치기에서 같은 게임 폴더를 선택·검사하고 **원본으로 돌아가기**를 누릅니다. `_ReMetacan_KR_Backup_v1.0.0`의 백업은 보존합니다. 파일이나 백업이 변경되면 복구를 중단합니다. 원본 백업이 손상되었을 때는 Steam **속성 → 설치된 파일 → 게임 파일 무결성 검사**로 원본을 복원하고 `ReMetacan_KoreanPatch_Licenses` 폴더를 제거합니다. 세이브는 삭제하지 않습니다.
+- 수동판: 게임 종료 후 설치 전에 백업한 원본 `level0`, `sharedassets0.assets`, `resources.assets`를 `ReMetacan_02_Data`에 덮어쓰고 `ReMetacan_KoreanPatch_Licenses` 폴더를 삭제합니다. 백업이 없으면 Steam **속성 → 설치된 파일 → 게임 파일 무결성 검사**로 원본을 복구하고 같은 라이선스 폴더를 제거합니다. 세이브는 삭제하지 않습니다. 수동판은 자동 설치기의 복구 기록을 만들지 않으므로 자동판의 복구 버튼을 사용할 수 없습니다.
 
 ## 오류 해결
 
-- 이 설치기는 디지털 서명이 없어 Windows 스마트 앱 컨트롤에서 차단될 수 있습니다. 설치 EXE만 차단된다면 수동판을 사용할 수 있습니다.
-- 스마트 앱 컨트롤이 실제 차단 원인일 때 사용자가 판단하여 Windows 보안 → 앱 및 브라우저 컨트롤 → 스마트 앱 컨트롤 설정에서 끌 수 있습니다. PC 전체의 앱 보호 수준이 낮아지므로 변경 전 재활성화 안내를 확인하세요. 설치기는 보안 설정을 변경하지 않습니다.
-- 공식 안내: https://support.microsoft.com/en-gb/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions
-- 경로가 너무 길다는 오류가 나오면 게임을 더 짧은 경로의 Steam 라이브러리로 이동하세요.
+### 스마트 앱 컨트롤이 설치기 또는 게임 실행을 차단할 때
+
+이 패치의 설치 EXE는 디지털 서명이 없어 Windows 스마트 앱 컨트롤에서 차단될 수 있습니다. 오류 안내에서 스마트 앱 컨트롤에 의한 차단인지 먼저 확인하세요.
+
+해당 기능이 차단 원인이라면 아래 설정을 끈 뒤 다시 실행할 수 있습니다. **이 설정은 PC 전체의 앱 실행 보호 수준을 낮추므로 변경 여부는 사용자가 판단해 주세요.** 변경 전 화면에 표시되는 재활성화 관련 안내와 [Microsoft 공식 안내](https://support.microsoft.com/ko-kr/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions)도 확인하세요.
+
+1. **Windows 보안**을 엽니다.
+2. **앱 및 브라우저 컨트롤 → 스마트 앱 컨트롤 설정**으로 이동합니다.
+3. 설정 변경을 선택한 경우 **끄기**로 바꾼 뒤, 차단됐던 설치기 또는 게임을 다시 실행합니다.
+
+설치 EXE만 차단된다면 **수동 설치판**을 이용할 수 있습니다. 수동판은 설치 EXE를 실행하지 않고 `패치파일` 내용을 복사하는 방식입니다. 게임 본체가 차단된 경우에는 수동 설치만으로 해결되지 않을 수 있습니다. 설치기는 보안 설정을 변경하지 않습니다.
+
+경로가 너무 길다는 오류가 나오면 게임을 더 짧은 경로의 Steam 라이브러리로 이동하세요.
+
+차단 원인이 다르거나 문제가 계속되면 오류 문구와 차단된 파일명을 확인한 뒤, 저장소의 [이슈(Issues) 탭](https://github.com/etashi04/Re-Metamorphosis-Candina/issues)에 제보해 주세요. 패치 버전, 장·장면, 앞뒤 대사, 화면 캡처와 재현 방법을 함께 적어 주세요. 로그·스크린샷·세이브를 공개할 때는 사용자 이름과 개인 경로를 가려 주세요.
 
 ## 주의
 
 - 원작자·개발사·배급사와 무관한 비공식 한국어 팬 패치입니다.
 - 게임 업데이트 후 호환되지 않을 수 있습니다.
-- 배포 파일은 SHA256SUMS.txt로 무결성을 확인할 수 있습니다.
-- 전체 분기 플레이 및 모든 배율의 화면 검증을 완료하지 않은 배포 후보입니다. 일부 배경·문서 이미지의 원문이 남아 있습니다.
+- 배포 파일은 `SHA256SUMS.txt`로 무결성을 확인할 수 있습니다.
+- 정품 게임이 필요합니다.
+- 전체 분기 플레이 및 모든 배율의 실제 화면 검증을 완료하지 않은 배포 후보입니다. 일부 배경·문서 이미지의 원문이 남아 있습니다.
 - 제작진의 고유명사, 출처 표기와 URL은 원문을 유지합니다.
-- Steam 업데이트 후에는 바로 덮어쓰지 말고 지원 빌드를 확인하세요.
-- 세이브는 %USERPROFILE%\AppData\LocalLow\DefaultCompany\ReMetacan_02\Utage\SaveReMetaCan_02에 있습니다. 패치는 해당 폴더를 변경하지 않습니다.
-- 원본 3개 파일과 추가 라이선스 파일 이외 게임 파일을 바꾸지 마세요.
-- 글꼴 Galmuri의 저작권 및 SIL Open Font License는 제3자_라이선스_고지.txt를 확인하세요.
+- 동봉 글꼴 등의 라이선스는 [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt)에 있습니다.
+- 다른 빌드·운영체제·모드와의 조합은 보장하지 않습니다. 설치 후 파일을 직접 수정하면 자동 복구가 중단될 수 있으므로 파일과 백업을 보존하세요.
+- 세이브는 `%USERPROFILE%\AppData\LocalLow\DefaultCompany\ReMetacan_02\Utage\SaveReMetaCan_02`에 있습니다. 패치는 해당 폴더를 변경하지 않습니다.
