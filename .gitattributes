@@ -1,0 +1,11 @@
+* text=auto
+*.cs text eol=crlf
+*.ps1 text eol=crlf
+*.py text eol=lf
+*.md text eol=lf
+*.tsv text eol=lf
+manifest.json -text
+patched-files.tsv -text
+README_자동.txt -text
+README_수동.txt -text
+제3자_라이선스_고지.txt -text
