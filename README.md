@@ -2,7 +2,7 @@
 
 Steam판 **Re:メタモルフォーゼ・キャンディーナ** 비공식 한국어 패치 저장소입니다.
 
-현재 배포 후보 버전은 `v1.0.0`이며 Steam 앱 ID `4804430`, 게임 빌드 `24063015`, Windows x64 환경을 대상으로 준비했습니다.
+현재 정식 배포 버전은 `v1.0.0`이며 Steam 앱 ID `4804430`, 게임 빌드 `24063015`, Windows x64 환경을 지원합니다.
 
 [Steam 공식 상점](https://store.steampowered.com/app/4804430/)
 
@@ -12,7 +12,7 @@ Steam판 **Re:メタモルフォーゼ・キャンディーナ** 비공식 한�
 
 ## 배포본
 
-현재 릴리스는 공개 전 초안입니다. 공개 후 [릴리스 페이지](https://github.com/etashi04/Re-Metamorphosis-Candina/releases)에서 다운로드할 수 있습니다.
+[최신 릴리스](https://github.com/etashi04/Re-Metamorphosis-Candina/releases/latest)에서 다운로드할 수 있습니다.
 
 - `ReMetamorphosisCandina_Korean_Patch_v1.0.0.zip`: GUI 설치기를 통한 자동 설치·원본 복구
 - `ReMetamorphosisCandina_Korean_Patch_Manual_v1.0.0.zip`: 게임 실행 파일이 있는 폴더에 직접 복사
@@ -65,7 +65,7 @@ Steam판 **Re:メタモルフォーゼ・キャンディーナ** 비공식 한�
 - 게임 업데이트 후 호환되지 않을 수 있습니다.
 - 배포 파일은 `SHA256SUMS.txt`로 무결성을 확인할 수 있습니다.
 - 정품 게임이 필요합니다.
-- 전체 분기 플레이 및 모든 배율의 실제 화면 검증을 완료하지 않은 배포 후보입니다. 일부 배경·문서 이미지의 원문이 남아 있습니다.
+- 전체 분기 플레이 및 모든 배율의 실제 화면 검증은 완료하지 않았습니다. 일부 배경·문서 이미지의 원문이 남아 있습니다.
 - 제작진의 고유명사, 출처 표기와 URL은 원문을 유지합니다.
 - 동봉 글꼴 등의 라이선스는 [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt)에 있습니다.
 - 다른 빌드·운영체제·모드와의 조합은 보장하지 않습니다. 설치 후 파일을 직접 수정하면 자동 복구가 중단될 수 있으므로 파일과 백업을 보존하세요.
